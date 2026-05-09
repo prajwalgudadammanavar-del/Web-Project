@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Index Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url(xpulse\ hd.jpg);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            padding: 30px 0;
+            font-size: 36px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 50px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h2 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .card-content p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Our Index Page</h1>
+    <p class="intro">Explore our featured content below</p>
+
+    <div class="gallery">
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="xpulse.jpg" alt="xpulse">
+            <div class="card-content">
+                <h2>Mountain Adventure</h2>
+                <p>Discover the breathtaking beauty of mountain landscapes. From towering peaks to serene valleys, explore nature's most spectacular destinations and experience the thrill of outdoor adventures.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="xpulse4v" alt="xpulse">
+            <div class="card-content">
+                <h2>Off-Road Prowess</h2>
+                <p>Off-Road Prowess: It features a 21-inch front wheel and 18-inch rear wheel (spoked), which are ideal for tackling rough terrain. The long-travel suspension is highly praised for soaking up bumps.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="pulse210.jpg" alt="xpulse">
+            <div class="card-content">
+                <h2>mechanics</h2>
+                <p>Technology: It includes a Bluetooth-enabled LCD instrument cluster with turn-by-turn navigation, call/SMS alerts, and an LED projector headlamp.</p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <img src="200.jpg" alt="xpulse">
+            <div class="card-content">
+                <h2>Ergonomics</h2>
+                <p>An upright seating position makes it comfortable for daily rides, though the seat height (825mm on Standard, 891mm on Pro) might be a bit tall for shorter riders.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Index Page. All rights reserved.</p>
+    </footer>
+</body>
+</html>

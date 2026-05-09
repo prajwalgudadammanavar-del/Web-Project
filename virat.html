@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virat Kohli | The King of RCB</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body, html {
+            height: 100%;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .background {
+            /* REPLACE 'royal.jpeg' WITH YOUR DOWNLOADED IMAGE FILENAME */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), 
+                        url('royal.jpeg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 215, 0, 0.3); /* Gold border */
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+
+        header { text-align: center; margin-bottom: 40px; }
+        h1 { font-size: 3rem; color: #fbd014; text-transform: uppercase; letter-spacing: 2px; }
+        .subtitle { font-style: italic; color: #ff4d4d; font-size: 1.2rem; }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border-bottom: 4px solid #cc0000;
+        }
+
+        .stat-card h3 { color: #fbd014; margin-bottom: 5px; }
+        .stat-card p { font-size: 1.5rem; font-weight: bold; }
+
+        .achievements-list { line-height: 1.8; }
+        .achievements-list h2 { color: #ff4d4d; margin-bottom: 15px; border-left: 5px solid #fbd014; padding-left: 15px; }
+        ul { list-style: none; }
+        li { margin-bottom: 10px; padding-left: 25px; position: relative; }
+        li::before { content: "🏏"; position: absolute; left: 0; }
+opacity:0.0px;
+
+        .footer { margin-top: 30px; text-align: center; font-weight: bold; color: #fbd014; }
+    </style>
+</head>
+<body>
+
+    <div class="background">
+        <div class="container">
+            <header>
+                <h1>Virat Kohli</h1>
+                <p class="subtitle">The Greatest of All Time | RCB Legend</p>
+            </header>
+
+            <div class="stats-grid">
+                <div class="stat-card"><h3>International Tons</h3><p>80+</p></div>
+                <div class="stat-card"><h3>IPL Runs</h3><p>8,000+</p></div>
+                <div class="stat-card"><h3>ODI Average</h3><p>58.72</p></div>
+                <div class="stat-card"><h3>IPL Tons</h3><p>8</p></div>
+            </div>
+
+            <div class="achievements-list">
+                <h2>Major Milestones</h2>
+                <ul>
+                    <li><strong>Most Centuries in ODIs:</strong> Surpassed Sachin Tendulkar with 50+ ODI hundreds.</li>
+                    <li><strong>IPL Record Holder:</strong> Most runs in a single IPL season (973 runs in 2016).</li>
+                    <li><strong>World Cup Glory:</strong> Member of the 2011 World Cup & 2024 T20 World Cup winning squads.</li>
+                    <li><strong>ICC Awards:</strong> 10 ICC Awards, including Cricketer of the Decade (2011-2020).</li>
+                    <li><strong>The Ultimate Chaser:</strong> Highest number of centuries in successful ODI run-chases.</li>
+                    <li><strong>RCB Icon:</strong> Only player to represent a single franchise (RCB) since the IPL started in 2008.</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                PLAY BOLD. GOAT.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

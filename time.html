@@ -1,0 +1,43 @@
+
+The Code
+HTML
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Date and Time</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f0f0; }
+        .clock-container { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+        #date { color: #666; font-size: 1.2rem; }
+        #time { color: #333; font-size: 3rem; font-weight: bold; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="clock-container">
+        <div id="date"></div>
+        <div id="time"></div>
+    </div>
+
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+
+            // Format Date (e.g., Monday, May 11, 2026)
+            const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('date').innerHTML = now.toLocaleDateString(undefined, dateOptions);
+
+            // Format Time (e.g., 10:30:05 AM)
+            document.getElementById('time').innerHTML = now.toLocaleTimeString();
+        }
+
+        // Update the clock every 1 second
+        setInterval(updateDateTime, 1000);
+
+        // Run immediately on page load
+        updateDateTime();
+    </script>
+
+</body>
+</html>
+
